@@ -16,7 +16,7 @@ window.siteContent = {
     heroKicker: "Social-Ecological System Sustainability Lab",
     heroTitle: "Welcome to the SESuS Lab",
     heroCopy:
-      "Our research applies social-ecological systems and ecological economics approaches to understand interactions between societies and ecosystems under global environmental change. We develop integrated approaches to coastal conservation and restoration that link biodiversity, climate mitigation and adaptation, economic development and social well-being.",
+      "We use social–ecological systems research and ecological economics to study how people and ecosystems shape one another as the environment changes. Our work informs coastal conservation and restoration that protect biodiversity, help mitigate and adapt to climate change, and support local economies and well-being.",
     heroResearch: "Explore research",
     heroJoin: "Join the lab",
     metricOneLabel: "Systems",
@@ -28,7 +28,7 @@ window.siteContent = {
     aboutKicker: "About",
     aboutTitle: "Research for sustainable coastal social-ecological systems.",
     aboutCopy:
-      "The Social-Ecological System Sustainability Lab is based at Xiamen University and led by Professor Jie Su. The lab focuses on social-ecological system sustainability, environmental economics, climate change adaptation, and environmental management.",
+      "Professor Jie Su leads the lab at Xiamen University. We bring together research on social–ecological systems, environmental economics and climate adaptation to inform environmental management.",
     piKicker: "Principal Investigator",
     piTitle: "Professor Jie Su",
     piPublications: "View publications",
@@ -49,7 +49,7 @@ window.siteContent = {
     researchKicker: "Research",
     researchTitle: "Research Interests",
     researchIntro:
-      "The lab works across social-ecological systems, environmental economics, and climate adaptation, with applications in mangroves, coastal restoration, sustainable aquaculture, and coastal management.",
+      "We bring together social–ecological systems research, environmental economics and climate adaptation to study mangroves, coastal restoration, sustainable aquaculture and coastal management.",
     peopleKicker: "Team",
     peopleTitle: "Team Members",
     teamPhotoCaption: "The SESuS Lab team",
@@ -57,27 +57,27 @@ window.siteContent = {
     projectsKicker: "Scientific Research",
     projectsTitle: "Research Projects",
     projectsIntro:
-      "Our projects examine coastal restoration, mangrove social-ecological systems, integrated aquaculture, and ecosystem services.",
+      "Our projects examine coastal restoration, mangrove social–ecological systems, integrated aquaculture and the benefits that ecosystems provide to people.",
     publicationsKicker: "Achievements",
     publicationsTitle: "Publications",
     publicationSearchLabel: "Search publications",
-    publicationSearchPlaceholder: "Search title, author, journal, theme",
+    publicationSearchPlaceholder: "Search by title, author, journal or topic",
     pubAll: "All",
     pubPapers: "Papers",
     pubChapters: "Book chapters",
     allYears: "All years",
-    noPublications: "No publications match this filter.",
+    noPublications: "No publications match your search or filters.",
     newsKicker: "News",
     newsTitle: "News",
     newsContact: "Share news",
     joinKicker: "Join Us",
     joinTitle: "Join us",
     joinIntro:
-      "We welcome students and researchers interested in social-ecological systems, coastal and ocean management, environmental and resource economics, and sustainability science.",
+      "We welcome students and researchers interested in social–ecological systems, coastal and ocean management, environmental and resource economics, or sustainability science.",
     contactKicker: "Contact",
-    contactTitle: "Get in Touch",
+    contactTitle: "Get in touch",
     contactIntro:
-      "For applications, collaborations, and media or academic enquiries, please contact Professor Jie Su by email.",
+      "Please email Professor Jie Su about joining the lab, collaborating with us, or making a media or academic enquiry.",
     contactLab: "Social-Ecological System Sustainability Lab",
     contactCollege: "College of the Environment and Ecology",
     contactInstitute: "Coastal and Ocean Management Institute (COMI)",
@@ -219,7 +219,7 @@ window.siteData = {
   piBio: {
     en: [
       "Jie Su is a professor at the College of the Environment and Ecology, Xiamen University, where she leads the Coastal Social-Ecological System Sustainability Lab.",
-      "Before joining Xiamen University, she conducted research at the University of Tokyo (2022–2025). She holds a PhD in Sustainability Science from the University of Tokyo (GPSS-GLI), an MSc in Environmental Science from Xiamen University, and a BSc in Environmental Science from Fudan University in China.",
+      "Before joining Xiamen University, she worked as a researcher at the University of Tokyo from 2022 to 2025. She earned a PhD in Sustainability Science from the University of Tokyo (GPSS-GLI), an MSc in Environmental Science from Xiamen University and a BSc in Environmental Science from Fudan University.",
       "She is affiliated with the State Key Laboratory of Marine Environmental Science; the Key Laboratory of the Coastal and Wetland Ecosystem, Ministry of Education; the National Observation and Research Station for the Taiwan Strait Marine Ecosystem; and the Fujian Provincial Key Laboratory for Coastal Ecology and Environmental Studies. She is also a Visiting Researcher at the Institute for Future Initiatives, The University of Tokyo.",
       "Beyond academia, she serves as an expert for the IPBES Spatial Planning and Connectivity Assessment and has served as a reviewer for the European Partnership BIODIVERSA+. Prior to joining Xiamen University, she was a Project Assistant Professor at the Institute for Future Initiatives, The University of Tokyo."
     ],
@@ -282,7 +282,7 @@ window.siteData = {
     "en": {
       "title": "Coastal Social–Ecological Dynamics",
       "tag": "Coastal dynamics",
-      "summary": "We study how coastal ecosystems and human societies shape one another, and how land use, livelihoods, and management influence change, stability, and recovery.",
+      "summary": "We study how people and coastal ecosystems shape one another, and how land use, livelihoods and management affect the way these systems change and recover.",
       "details": [
         "Human–ecosystem interactions",
         "Drivers of coastal change",
@@ -310,7 +310,7 @@ window.siteData = {
     "en": {
       "title": "Coupled Systems and Feedbacks",
       "tag": "Coupled systems",
-      "summary": "We examine interactions and feedbacks between mangroves, aquaculture, and livelihoods, combining evidence synthesis, field research, and modelling to understand how ecological, economic, and social benefits persist.",
+      "summary": "We combine evidence synthesis, field research and modelling to study how mangroves, aquaculture and livelihoods influence one another, and what helps their ecological, economic and social benefits persist.",
       "details": [
         "Human–ecosystem feedbacks",
         "Integrated mangrove–aquaculture systems",
@@ -338,7 +338,7 @@ window.siteData = {
     "en": {
       "title": "Conservation and Restoration Planning",
       "tag": "Conservation planning",
-      "summary": "We use cost-minimisation and multi-objective spatial optimisation to identify coastal conservation and restoration priorities, balancing benefits and costs under changing climate and socioeconomic conditions.",
+      "summary": "We use cost-minimisation and multi-objective spatial models to identify where to conserve or restore coastal ecosystems, weighing benefits and costs under different climate and socioeconomic conditions.",
       "details": [
         "Conservation and restoration priorities",
         "Opportunity costs and multiple objectives",
@@ -366,7 +366,7 @@ window.siteData = {
     "en": {
       "title": "Nature-based Solutions",
       "tag": "Nature-based solutions",
-      "summary": "We study how protecting, restoring, and sustainably managing coastal ecosystems can support biodiversity, climate mitigation and adaptation, and human well-being. We assess their effectiveness and the conditions needed for implementation.",
+      "summary": "We study how protecting, restoring and managing coastal ecosystems sustainably can benefit biodiversity, support climate mitigation and adaptation, and improve human well-being. We assess when these approaches work and what makes them possible.",
       "details": [
         "Ecosystem conservation and restoration",
         "Climate mitigation and adaptation",
@@ -774,21 +774,21 @@ window.siteData = {
       titleEn: "Undergraduate students",
       titleZh: "本科生",
       bodyEn:
-        "Undergraduate students can gain research experience through field surveys, laboratory work, and data analysis, including innovation projects and thesis research.",
+        "Undergraduates can gain experience in field surveys, laboratory work and data analysis through student innovation projects or thesis research.",
       bodyZh:
         "我们为本科生提供野外调查、室内实验和数据分析等科研实践机会，支持大学生创新项目与毕业论文研究。",
-      materialsEn: "Email Jie Su with your interests and possible project ideas.",
+      materialsEn: "Email Jie Su with a brief note about your interests and any project ideas.",
       materialsZh: "请通过邮件联系苏婕老师，并简要说明研究兴趣和可能的项目方向。"
     },
     {
       titleEn: "Master’s students",
       titleZh: "硕士研究生",
       bodyEn:
-        "We typically recruit two to three master’s students each year. Contact Jie Su to discuss your interests and their fit with the lab.",
+        "We typically recruit two to three master’s students each year. Email Jie Su to discuss how your interests align with the lab’s research.",
       bodyZh:
         "我们每年通常招收2—3名硕士研究生。欢迎联系苏婕老师，讨论研究兴趣与课题组方向的契合情况。",
       materialsEn:
-        "Please send a cover letter describing your motivation, research interests, and key skills or coursework, your CV, and your transcript.",
+        "Please send a CV, a transcript and a cover letter outlining your motivation, research interests and relevant skills or coursework.",
       materialsZh:
         "请发送一封申请信，说明加入课题组的动机、研究兴趣，以及相关技能或课程背景，并附上个人简历和成绩单。"
     },
@@ -800,7 +800,7 @@ window.siteData = {
       bodyZh:
         "我们每年通常招收1—2名博士研究生。国际申请者可申请奖学金，部分项目涵盖学费、住宿或住宿补贴、生活费及医疗保险；申请条件与资助范围以相应项目及厦门大学招生说明为准。",
       materialsEn:
-        "Please send a cover letter describing your motivation and proposed research questions and methods, together with a CV outlining your research interests, skills, and achievements, and your transcript.",
+        "Please send a transcript, a CV outlining your research interests, skills and achievements, and a cover letter explaining your motivation, proposed research questions and methods.",
       materialsZh:
         "请发送一封申请信，说明攻读博士学位及加入课题组的动机、拟研究的问题与方法，并附上介绍研究兴趣、技能与成果的个人简历和成绩单。"
     },
@@ -810,7 +810,7 @@ window.siteData = {
       bodyEn:
         "We welcome enquiries about postdoctoral and visiting research opportunities.",
       bodyZh: "欢迎咨询博士后或访问研究机会。",
-      materialsEn: "Please email Jie Su with your CV, research interests, and possible collaboration ideas.",
+      materialsEn: "Please email Jie Su with your CV and a brief description of your research interests and ideas for collaboration.",
       materialsZh: "请通过邮件发送简历、研究兴趣和可能的合作设想。"
     }
   ]
