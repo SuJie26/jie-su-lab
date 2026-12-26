@@ -621,7 +621,7 @@ window.siteData = {
       category: "climate",
       period: "2025-2028",
       roleEn: "Co-I",
-      roleZh: "参与",
+      roleZh: "骨干",
       titleEn:
         "Development of an Early-Warning Model and Information Service for Marine Enterprise Exposure to Climate Risks: A Case Study of Fujian Province",
       titleZh: "气候风险下海洋企业暴露度预警模型研发与信息服务——以福建省为例",
@@ -632,7 +632,7 @@ window.siteData = {
       category: "bluecarbon",
       period: "2026-2028",
       roleEn: "Co-I",
-      roleZh: "参与",
+      roleZh: "骨干",
       titleEn: "Zhangjiang Estuary Mangrove Carbon Sink Enhancement and Ecological Health Synergistic Demonstration",
       titleZh: "漳江口红树林增汇与生态健康协同增效示范",
       funderEn: "Key Project, State Key Laboratory of Marine Biogeochemistry",
