@@ -213,7 +213,7 @@
     target.innerHTML = projects
       .map(
         (project) => `
-          <article class="project-card" id="project-${escapeHtml(project.category)}">
+          <article class="project-card" id="project-${escapeHtml(project.anchor || project.category)}">
             <p class="card-tag">${escapeHtml(t("projectFilters")[project.category])}</p>
             <h3>${escapeHtml(localized(project, "title"))}</h3>
             <dl>
